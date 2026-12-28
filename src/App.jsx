@@ -311,7 +311,10 @@ export default function App() {
                 <div className="text-sm text-[#9AA1AC]">{education.institution}</div>
               </div>
             </div>
-            <span className="font-mono-label text-xs text-[#9AA1AC]">{education.period}</span>
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="font-mono-label text-xs text-[#3FA66A]">CGPA: {education.cgpa}</span>
+              <span className="font-mono-label text-xs text-[#9AA1AC]">{education.period}</span>
+            </div>
           </div>
         </section>
 

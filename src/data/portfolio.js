@@ -7,7 +7,6 @@ export const portfolioData = {
     actions: [
       { label: 'View projects', href: '#ev-charge-hub', primary: true },
       { label: 'GitHub', href: 'https://github.com/ChandramouliJoarder', external: true },
-      { label: 'Email', href: 'mailto:joarderchandramouli@gmail.com', external: false },
     ],
   },
 
@@ -107,6 +106,7 @@ export const portfolioData = {
     degree: 'B.Tech, Electrical Engineering',
     institution: 'Netaji Subhas University of Technology',
     period: '2023 – 2027',
+    cgpa: '7.34',
   },
 
   contact: {
