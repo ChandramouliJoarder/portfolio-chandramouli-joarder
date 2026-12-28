@@ -1,9 +1,11 @@
 export const portfolioData = {
   hero: {
     name: 'Chandramouli Joarder',
-    headline: 'Full-stack developer with an electrical engineering background',
+    headline: 'Full-Stack Developer & Computer Vision Researcher',
     summary:
-      'I build web platforms (React, Node.js, databases) and have worked on computer vision and EV systems.',
+      'I build full-stack web applications with React, Node.js, Express, and MongoDB, and have worked on computer vision pipelines in Python and OpenCV.',
+    intro:
+      'Currently pursuing a B.Tech in Electrical Engineering at Netaji Subhas University of Technology (2023–2027), I enjoy building reliable backend systems, real-time web interfaces, and data-driven pipelines. Previously, I interned at the Indian Statistical Institute, Kolkata, where I co-authored an IEEE CINS 2025 paper on cricket ball detection.',
     actions: [
       { label: 'View projects', href: '#ev-charge-hub', primary: true },
       { label: 'GitHub', href: 'https://github.com/ChandramouliJoarder', external: true },
@@ -21,15 +23,15 @@ export const portfolioData = {
     highlights: [
       {
         label: 'REAL-TIME SLOTS',
-        text: 'Real-time slot availability with Socket.io station rooms (`station_<id>`) broadcasting `slotStatusChanged` events.',
+        text: 'Socket.io station rooms (`station_<id>`) broadcast `slotStatusChanged` events so all connected clients see slot availability updates immediately.',
       },
       {
-        label: 'GEOSPATIAL & AGGREGATION',
-        text: 'MongoDB 2dsphere geospatial indexing for station search and aggregation pipelines for station analytics.',
+        label: 'GEOSPATIAL & TRIP PLANNING',
+        text: 'MongoDB `2dsphere` geospatial indexing powers location-based station discovery, alongside a trip planner and aggregation pipelines for station analytics.',
       },
       {
         label: 'AUTH, PAYMENTS & CRON',
-        text: 'JWT authentication with role-based access (`user`, `owner`, `admin`), Razorpay test-mode payment verification, and `node-cron` background reminder jobs.',
+        text: 'JWT authentication with role-based access (`user`, `owner`, `admin`), Razorpay test-mode payment verification, and `node-cron` background jobs every 30 minutes for booking reminders.',
       },
     ],
     architecture: {
