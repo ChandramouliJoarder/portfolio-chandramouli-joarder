@@ -85,14 +85,6 @@ export const portfolioData = {
     ],
   },
 
-  hardware: {
-    id: 'hardware',
-    tag: 'HARDWARE & EV BACKGROUND',
-    institution: 'Electrical Engineering at NSUT',
-    summary:
-      'BLDC motor drive simulation in Simulink/Simscape and battery charging methodology research for an EV scooter application.',
-  },
-
   skills: [
     { category: 'Languages', items: ['C++', 'Python', 'JavaScript'] },
     { category: 'Web', items: ['React', 'Node.js', 'Express', 'Tailwind CSS', 'HTML', 'CSS'] },

@@ -1,7 +1,6 @@
 import {
   ArrowRight,
   ArrowUpRight,
-  Cpu,
   ExternalLink,
   GitBranch,
   GraduationCap,
@@ -10,7 +9,7 @@ import {
 import { portfolioData } from './data/portfolio';
 
 export default function App() {
-  const { hero, featuredProject, research, hardware, skills, education, contact } = portfolioData;
+  const { hero, featuredProject, research, skills, education, contact } = portfolioData;
 
   return (
     <div className="min-h-screen bg-[#0B0D10] text-[#EAECEF]">
@@ -243,23 +242,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* 4. Hardware & EV Background */}
-        <section id={hardware.id} aria-labelledby="hardware-heading" className="space-y-4">
-          <div className="border-b border-[#22262E] pb-3">
-            <span className="font-mono-label text-[11px] uppercase tracking-widest text-[#3FA66A]">
-              {hardware.tag}
-            </span>
-            <h2 id="hardware-heading" className="mt-1 text-xl font-semibold text-[#EAECEF] flex items-center gap-2">
-              <Cpu className="w-5 h-5 text-[#3FA66A]" aria-hidden="true" />
-              <span>{hardware.institution}</span>
-            </h2>
-          </div>
-          <p className="border border-[#22262E] bg-[#12151B] p-5 rounded-sm text-sm sm:text-base text-[#9AA1AC] leading-relaxed">
-            {hardware.summary}
-          </p>
-        </section>
-
-        {/* 5. Skills */}
+        {/* 4. Skills */}
         <section id="skills" aria-labelledby="skills-heading" className="space-y-4">
           <div className="border-b border-[#22262E] pb-3">
             <span className="font-mono-label text-[11px] uppercase tracking-widest text-[#3FA66A]">
